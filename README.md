@@ -46,3 +46,10 @@ A data pipeline is more than code that works once. Design for repeatable runs, b
 ## Contributing
 
 Improve explanations, report errors, or suggest exercises through issues and pull requests. Keep examples small, reproducible, and free of private data or credentials.
+
+## Dibyendu Banerjee's technical portfolio
+
+- [Building Intelligent Agents](https://github.com/dibyendu-banerjee/building-intelligent-agents) - practical AI agent architecture and MCP
+- [Context Engineering Patterns](https://github.com/dibyendu-banerjee/context-engineering-patterns) - memory, state, retrieval, RAG and context budgets
+- [Python for Data Science](https://github.com/dibyendu-banerjee/python-for-data-science) - Python, statistics and machine-learning learning path
+- [Theory and Practice of AI](https://github.com/dibyendu-banerjee/theory-practice-ai) - the AI and machine-learning book companion
